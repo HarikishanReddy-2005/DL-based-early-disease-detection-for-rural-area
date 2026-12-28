@@ -1,0 +1,16 @@
+{
+  "short_name": "CureAI",
+  "name": "CureAI Early Disease Detection Center",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#131b2d",
+  "theme_color": "#3b82f6",
+  "display": "standalone",
+  "orientation": "any"
+}
